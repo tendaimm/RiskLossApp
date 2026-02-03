@@ -162,7 +162,3 @@ npm run dev  # Vite dev server with hot reload
 - `src/services/` - API client functions
 - `src/types/` - TypeScript type definitions
 - `src/utils/` - Utility functions
-
-## License
-
-Private enterprise application - All rights reserved.
